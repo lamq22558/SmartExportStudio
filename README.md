@@ -1,1 +1,1 @@
-# Auto Export Studio
+# Smart Export Studio
